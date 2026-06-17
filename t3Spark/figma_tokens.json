@@ -1,0 +1,258 @@
+{
+  "SparkTokens": {
+    "Colors": {
+      "Brand": {
+        "primary-50": {
+          "$value": "#eef2ff",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-50"
+        },
+        "primary-100": {
+          "$value": "#e0e7ff",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-100"
+        },
+        "primary-200": {
+          "$value": "#c7d2fe",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-200"
+        },
+        "primary-300": {
+          "$value": "#a5b4fc",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-300"
+        },
+        "primary-400": {
+          "$value": "#818cf8",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-400"
+        },
+        "primary-500": {
+          "$value": "#6366f1",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-500"
+        },
+        "primary-600": {
+          "$value": "#4f46e5",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-600"
+        },
+        "primary-700": {
+          "$value": "#4338ca",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-700"
+        },
+        "primary-800": {
+          "$value": "#3730a3",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-800"
+        },
+        "primary-900": {
+          "$value": "#312e81",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-primary-900"
+        },
+        "teal-500": {
+          "$value": "#14b8a6",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-secondary-500"
+        },
+        "teal-600": {
+          "$value": "#0d9488",
+          "$type": "color",
+          "$description": "Variable mapping for brand token --color-secondary-600"
+        }
+      },
+      "Neutrals": {
+        "slate-50": {
+          "$value": "#f8fafc",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-50"
+        },
+        "slate-100": {
+          "$value": "#f1f5f9",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-100"
+        },
+        "slate-200": {
+          "$value": "#e2e8f0",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-200"
+        },
+        "slate-300": {
+          "$value": "#cbd5e1",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-300"
+        },
+        "slate-400": {
+          "$value": "#94a3b8",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-400"
+        },
+        "slate-500": {
+          "$value": "#64748b",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-500"
+        },
+        "slate-600": {
+          "$value": "#475569",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-600"
+        },
+        "slate-700": {
+          "$value": "#334155",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-700"
+        },
+        "slate-800": {
+          "$value": "#1e293b",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-800"
+        },
+        "slate-900": {
+          "$value": "#0f172a",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-900"
+        },
+        "slate-950": {
+          "$value": "#020617",
+          "$type": "color",
+          "$description": "Slate token value mapping for --color-neutral-950"
+        }
+      },
+      "Feedback": {
+        "success-50": {
+          "$value": "#f0fdf4",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-success-50"
+        },
+        "success-500": {
+          "$value": "#22c55e",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-success-500"
+        },
+        "success-600": {
+          "$value": "#16a34a",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-success-600"
+        },
+        "warning-50": {
+          "$value": "#fffbeb",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-warning-50"
+        },
+        "warning-500": {
+          "$value": "#eab308",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-warning-500"
+        },
+        "warning-600": {
+          "$value": "#ca8a04",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-warning-600"
+        },
+        "danger-50": {
+          "$value": "#fef2f2",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-danger-50"
+        },
+        "danger-500": {
+          "$value": "#ef4444",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-danger-500"
+        },
+        "danger-600": {
+          "$value": "#dc2626",
+          "$type": "color",
+          "$description": "Semantic status token mapping for --color-danger-600"
+        }
+      }
+    },
+    "Spacing": {
+      "xxs": {
+        "$value": "2px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-xxs"
+      },
+      "xs": {
+        "$value": "4px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-xs"
+      },
+      "sm": {
+        "$value": "8px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-sm"
+      },
+      "ms": {
+        "$value": "12px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-ms"
+      },
+      "md": {
+        "$value": "16px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-md"
+      },
+      "lg": {
+        "$value": "24px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-lg"
+      },
+      "xl": {
+        "$value": "32px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-xl"
+      },
+      "xxl": {
+        "$value": "48px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-xxl"
+      },
+      "3xl": {
+        "$value": "64px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-3xl"
+      },
+      "4xl": {
+        "$value": "96px",
+        "$type": "dimension",
+        "$description": "System 8pt scale step index: --space-4xl"
+      }
+    },
+    "Radiuses": {
+      "none": {
+        "$value": "0px",
+        "$type": "dimension"
+      },
+      "xs": {
+        "$value": "2px",
+        "$type": "dimension"
+      },
+      "sm": {
+        "$value": "4px",
+        "$type": "dimension"
+      },
+      "md": {
+        "$value": "8px",
+        "$type": "dimension"
+      },
+      "lg": {
+        "$value": "12px",
+        "$type": "dimension"
+      },
+      "xl": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "2xl": {
+        "$value": "24px",
+        "$type": "dimension"
+      },
+      "full": {
+        "$value": "9999px",
+        "$type": "dimension"
+      }
+    }
+  }
+}

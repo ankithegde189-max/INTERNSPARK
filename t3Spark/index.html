@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SparkDS — Premium Design System Playground & Guidelines</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="ds-container">
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="ds-sidebar">
+      <div class="ds-brand">
+        <div class="ds-logo">S</div>
+        <span class="ds-brand-name">SparkDS v1.0</span>
+      </div>
+      <nav>
+        <ul class="ds-nav-list">
+          <li>
+            <button class="ds-nav-btn active" data-target="dashboard">
+              <svg class="ds-nav-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+              Dashboard
+            </button>
+          </li>
+          <li>
+            <button class="ds-nav-btn" data-target="tokens">
+              <svg class="ds-nav-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+              Design Tokens
+            </button>
+          </li>
+          <li>
+            <button class="ds-nav-btn" data-target="components">
+              <svg class="ds-nav-icon" viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+              Components
+            </button>
+          </li>
+          <li>
+            <button class="ds-nav-btn" data-target="guidelines">
+              <svg class="ds-nav-icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+              Guidelines & QA
+            </button>
+          </li>
+          <li>
+            <button class="ds-nav-btn" data-target="export">
+              <svg class="ds-nav-icon" viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+              Figma & Dev Export
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <div class="ds-sidebar-footer">
+        <div>SparkDS UI Kit v1.0.0</div>
+        <div>Created by <a href="#" target="_blank">Antigravity AI</a></div>
+        <div style="margin-top: 10px;">
+          <button class="btn btn-sm btn-primary" onclick="window.print()" style="width: 100%; font-size: 11px;">
+            <svg viewBox="0 0 24 24" style="width: 12px; height: 12px; fill: white;"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+            Print PDF Manual
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="ds-main">
+
+      <!-- ==========================================
+           SECTION 1: DASHBOARD
+           ========================================== -->
+      <section id="dashboard" class="ds-section active">
+        <div class="db-hero">
+          <div class="db-hero-content">
+            <span class="db-hero-badge">System Ready</span>
+            <h1>SparkDS Design System</h1>
+            <p>Welcome to SparkDS, a premium component library and token playground. Built with a focus on rich aesthetics, accessibility, and frictionless developer handoff. Inspect live states, generate variables, and download fully-formatted guidelines.</p>
+            <button class="btn btn-md btn-primary" onclick="document.querySelector('[data-target=components]').click()">
+              Explore Components
+            </button>
+          </div>
+          <div class="db-hero-bg-pattern"></div>
+        </div>
+
+        <div class="db-stats-grid">
+          <div class="db-stat-card">
+            <span class="db-stat-num" id="stat-colors">42</span>
+            <span class="db-stat-label">Design Tokens</span>
+            <span class="db-stat-desc">Colors, spacing increments, font sizes, shadows and radii.</span>
+          </div>
+          <div class="db-stat-card">
+            <span class="db-stat-num" id="stat-components">3</span>
+            <span class="db-stat-label">Core UI Components</span>
+            <span class="db-stat-desc">Buttons, detailed input fields, and rich presentation cards.</span>
+          </div>
+          <div class="db-stat-card">
+            <span class="db-stat-num" id="stat-variants">65+</span>
+            <span class="db-stat-label">Interactive Variants</span>
+            <span class="db-stat-desc">Toggles for size, colors, error states, and custom themes.</span>
+          </div>
+          <div class="db-stat-card">
+            <span class="db-stat-num">AA+</span>
+            <span class="db-stat-label">Accessibility</span>
+            <span class="db-stat-desc">All primary configurations pass WCAG color contrast standards.</span>
+          </div>
+        </div>
+
+        <div style="background: white; border: 1px solid var(--color-neutral-200); border-radius: var(--radius-xl); padding: var(--space-xl); box-shadow: var(--shadow-sm);">
+          <h2 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Quick Start Guideline</h2>
+          <p style="color: var(--color-neutral-600); margin-bottom: var(--space-md); line-height: var(--line-height-relaxed);">
+            SparkDS is built using standard CSS variables, making it framework-agnostic. Simply load our token system stylesheet and reference variable names to maintain visual consistency across Figma and web applications.
+          </p>
+          <div class="code-snippet-box" style="margin-top: 15px;">
+            <div class="code-header">
+              <span class="code-title">CSS Integration</span>
+              <button class="copy-btn" onclick="navigator.clipboard.writeText('@import url(\'index.css\');')">Copy Snippet</button>
+            </div>
+            <div class="code-body">
+              <pre><code>&lt;link rel="stylesheet" href="index.css"&gt;
+
+<span style="color: var(--color-primary-400);">/* Reference variables in your custom stylesheets */</span>
+.my-custom-element {
+  background: var(--color-primary-500);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-md);
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 2: TOKENS
+           ========================================== -->
+      <section id="tokens" class="ds-section">
+        <div class="section-header">
+          <h1 class="section-title">Design Tokens</h1>
+          <p class="section-desc">Design tokens are the visual atoms of our design system. These variables define the core styling choices of color, typography, spacing, shadows, and borders.</p>
+        </div>
+
+        <!-- Colors Subsection -->
+        <h2 class="token-subsection-title">Brand & Accent Colors</h2>
+        <div class="color-grid" id="color-grid-brand"></div>
+
+        <h2 class="token-subsection-title">Neutrals (Grayscale System)</h2>
+        <div class="color-grid" id="color-grid-neutrals"></div>
+
+        <h2 class="token-subsection-title">Feedback & Semantics</h2>
+        <div class="color-grid" id="color-grid-feedback"></div>
+
+        <!-- Typography Subsection -->
+        <h2 class="token-subsection-title">Typography Scale</h2>
+        <div class="type-table-container">
+          <table class="type-table">
+            <thead>
+              <tr>
+                <th>Token Variable</th>
+                <th>Rem / Pixel Value</th>
+                <th>Heading Weight</th>
+                <th>Visual Preview</th>
+              </tr>
+            </thead>
+            <tbody id="type-table-body">
+              <!-- JS Injected -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Spacing Scale -->
+        <h2 class="token-subsection-title">Spacing Scale</h2>
+        <div class="spacing-container" id="spacing-visualizer">
+          <!-- JS Injected -->
+        </div>
+
+        <!-- Borders & Elevation -->
+        <h2 class="token-subsection-title">Borders & Elevation (Shadows)</h2>
+        <div class="box-model-grid">
+          <div class="box-model-card">
+            <div class="box-model-visual" style="border-radius: var(--radius-sm);">sm (4px)</div>
+            <div class="color-name">SM Border Radius</div>
+            <div class="color-var">--radius-sm</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="border-radius: var(--radius-md);">md (8px)</div>
+            <div class="color-name">MD Border Radius</div>
+            <div class="color-var">--radius-md</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="border-radius: var(--radius-lg);">lg (12px)</div>
+            <div class="color-name">LG Border Radius</div>
+            <div class="color-var">--radius-lg</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="border-radius: var(--radius-xl);">xl (16px)</div>
+            <div class="color-name">XL Border Radius</div>
+            <div class="color-var">--radius-xl</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="box-shadow: var(--shadow-sm); border: none;">shadow-sm</div>
+            <div class="color-name">Small Shadow</div>
+            <div class="color-var">--shadow-sm</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="box-shadow: var(--shadow-md); border: none;">shadow-md</div>
+            <div class="color-name">Medium Shadow</div>
+            <div class="color-var">--shadow-md</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="box-shadow: var(--shadow-lg); border: none;">shadow-lg</div>
+            <div class="color-name">Large Shadow</div>
+            <div class="color-var">--shadow-lg</div>
+          </div>
+          <div class="box-model-card">
+            <div class="box-model-visual" style="box-shadow: var(--shadow-xl); border: none;">shadow-xl</div>
+            <div class="color-name">Extra Large Shadow</div>
+            <div class="color-var">--shadow-xl</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 3: COMPONENTS SHOWROOM
+           ========================================== -->
+      <section id="components" class="ds-section">
+        <div class="section-header">
+          <h1 class="section-title">Component Playground</h1>
+          <p class="section-desc">Test UI components interactively with real-time variants, size adjustments, and loading states. Grab clean copy-pasteable HTML and CSS snippets instantly.</p>
+        </div>
+
+        <div style="display: flex; gap: var(--space-xs); margin-bottom: var(--space-lg); border-bottom: 2px solid var(--color-neutral-200); padding-bottom: 2px;">
+          <button class="btn btn-sm btn-ghost active" id="comp-tab-btn" onclick="switchComponentTab('btn')">Buttons</button>
+          <button class="btn btn-sm btn-ghost" id="comp-tab-form" onclick="switchComponentTab('form')">Form Elements</button>
+          <button class="btn btn-sm btn-ghost" id="comp-tab-card" onclick="switchComponentTab('card')">Cards</button>
+        </div>
+
+        <div class="showroom-grid">
+          <!-- Central Interactive Stage -->
+          <div class="showroom-stage" id="showroom-canvas">
+            <!-- Rendered Component Preview (JS Injected) -->
+          </div>
+
+          <!-- Right Sidebar Control Panel -->
+          <div class="showroom-controls" id="showroom-controls-panel">
+            <!-- Toggles and variants (JS Injected dynamically based on selected component category) -->
+          </div>
+
+          <!-- Dynamic Code Exporter Snippet -->
+          <div class="code-snippet-box">
+            <div class="code-header">
+              <span class="code-title">HTML Code Snippet</span>
+              <button class="copy-btn" id="snippet-copy-btn">Copy HTML</button>
+            </div>
+            <div class="code-body">
+              <pre><code id="snippet-code-display">&lt;button class="btn btn-primary"&gt;Button&lt;/button&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Print-only static catalog of all components for PDF guidelines completeness -->
+        <div class="print-only-components-catalog">
+          <h2 style="font-size: var(--font-size-2xl); margin: var(--space-xl) 0 var(--space-md) 0; border-bottom: 1px solid var(--color-neutral-300); padding-bottom: var(--space-xs); color: var(--color-neutral-900);">Visual Component Specification</h2>
+          
+          <h3 style="font-size: var(--font-size-lg); margin-top: var(--space-lg); margin-bottom: var(--space-sm); color: var(--color-neutral-800);">1. Buttons Catalog</h3>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); margin-bottom: var(--space-xl);">
+            <button class="btn btn-primary btn-md">Primary Button</button>
+            <button class="btn btn-secondary btn-md">Secondary Button</button>
+            <button class="btn btn-ghost btn-md">Ghost Button</button>
+            <button class="btn btn-danger btn-md">Danger Button</button>
+            <button class="btn btn-success btn-md">Success Button</button>
+            <button class="btn btn-primary btn-sm">Small Button</button>
+            <button class="btn btn-primary btn-lg">Large Button</button>
+            <button class="btn btn-primary btn-md btn-loading">Loading</button>
+            <button class="btn btn-primary btn-md" disabled>Disabled Button</button>
+          </div>
+
+          <h3 style="font-size: var(--font-size-lg); margin-top: var(--space-lg); margin-bottom: var(--space-sm); color: var(--color-neutral-800);">2. Form Controls Catalog</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl);">
+            <div class="form-field">
+              <label class="form-label">Default Input</label>
+              <div class="input-container">
+                <input class="form-input" type="text" placeholder="Enter text...">
+              </div>
+              <span class="form-helper">This is standard text helper.</span>
+            </div>
+            
+            <div class="form-field form-field-error">
+              <label class="form-label">Error State Input</label>
+              <div class="input-container">
+                <input class="form-input" type="text" value="Invalid entry">
+              </div>
+              <span class="form-helper">Invalid value error text.</span>
+            </div>
+
+            <div class="form-field form-field-success">
+              <label class="form-label">Success State Input</label>
+              <div class="input-container">
+                <input class="form-input" type="text" value="Valid entry">
+              </div>
+              <span class="form-helper">Success helper text validation.</span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label">Select Option</label>
+              <div class="form-select-container">
+                <select class="form-select">
+                  <option>Standard Delivery</option>
+                  <option>Express Shipping</option>
+                </select>
+                <svg class="form-select-arrow" viewBox="0 0 24 24" style="fill: var(--color-neutral-500);"><path d="M7 10l5 5 5-5z"/></svg>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: var(--space-sm); justify-content: center;">
+              <label class="control-label-row">
+                <div class="custom-checkbox" style="background-color: var(--color-primary-600); border-color: var(--color-primary-600);">
+                  <svg class="custom-checkbox-check" viewBox="0 0 24 24" style="opacity: 1; transform: scale(1); fill: white; width: 12px; height: 12px;"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </div>
+                <span class="form-label">Checkbox Checked</span>
+              </label>
+
+              <label class="control-label-row">
+                <div class="custom-radio" style="border-color: var(--color-primary-600);">
+                  <div class="custom-radio-dot" style="opacity: 1; transform: scale(1); background-color: var(--color-primary-600); width: 10px; height: 10px; border-radius: 50%;"></div>
+                </div>
+                <span class="form-label">Radio Selected</span>
+              </label>
+
+              <label class="control-label-row">
+                <div class="custom-switch" style="background-color: var(--color-success-500);">
+                  <div class="custom-switch-thumb" style="transform: translateX(20px); position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; background-color: white; border-radius: 50%;"></div>
+                </div>
+                <span class="form-label">Switch On</span>
+              </label>
+            </div>
+          </div>
+
+          <h3 style="font-size: var(--font-size-lg); margin-top: var(--space-lg); margin-bottom: var(--space-sm); color: var(--color-neutral-800); page-break-before: always;">3. UI Cards Catalog</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-lg); margin-bottom: var(--space-xl);">
+            <!-- Product Card -->
+            <div class="card card-elevated product-card" style="max-width: 100%;">
+              <span class="product-badge">-20% Off</span>
+              <div class="product-image-area">
+                <svg width="100%" height="100%" viewBox="0 0 200 120" style="background: linear-gradient(135deg, #eef2ff, #c7d2fe);">
+                  <circle cx="100" cy="60" r="35" fill="none" stroke="#6366f1" stroke-width="4" stroke-dasharray="10 5" />
+                  <polygon points="100,35 110,65 85,45" fill="#14b8a6" opacity="0.8"/>
+                  <circle cx="100" cy="60" r="15" fill="#4f46e5" />
+                </svg>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Audio Equipment</span>
+                <h3 class="product-title">Studio Pro Headphones</h3>
+                <div class="product-rating">
+                  <div class="rating-stars">
+                    <svg class="rating-star-icon" viewBox="0 0 24 24" style="fill: var(--color-accent-500); width:14px; height:14px;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="rating-star-icon" viewBox="0 0 24 24" style="fill: var(--color-accent-500); width:14px; height:14px;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="rating-star-icon" viewBox="0 0 24 24" style="fill: var(--color-accent-500); width:14px; height:14px;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="rating-star-icon" viewBox="0 0 24 24" style="fill: var(--color-accent-500); width:14px; height:14px;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="rating-star-icon" viewBox="0 0 24 24" style="fill: var(--color-accent-500); width:14px; height:14px;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  </div>
+                  <span class="rating-count">(124 reviews)</span>
+                </div>
+                <div class="product-footer">
+                  <div class="product-price-container">
+                    <span class="product-price">$240.00</span>
+                  </div>
+                  <button class="btn btn-sm btn-primary">Buy Now</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="card card-outlined profile-card" style="max-width: 100%;">
+              <div class="profile-avatar-container">
+                <svg class="profile-avatar" viewBox="0 0 100 100" style="background-color: var(--color-primary-100); width: 96px; height: 96px; border-radius: 50%;">
+                  <circle cx="50" cy="35" r="20" fill="var(--color-primary-500)"/>
+                  <path d="M15 85c0-15 15-25 35-25s35 10 35 25z" fill="var(--color-primary-600)"/>
+                </svg>
+              </div>
+              <h3 class="profile-name">Sarah Jenkins</h3>
+              <span class="profile-role">Lead Product Designer</span>
+              <p class="profile-bio" style="font-size: var(--font-size-sm); color: var(--color-neutral-500); margin-top: var(--space-xs);">Designing layout tools and design systems for enterprise web application models.</p>
+              <div class="profile-stats" style="display: flex; justify-content: space-around; width: 100%; border-top: 1px solid var(--color-neutral-200); border-bottom: 1px solid var(--color-neutral-200); margin-top: var(--space-md); padding: var(--space-sm) 0;">
+                <div class="profile-stat-item"><span class="profile-stat-num" style="font-size: 15px;">4.9k</span><span class="profile-stat-lbl">Followers</span></div>
+                <div class="profile-stat-item"><span class="profile-stat-num" style="font-size: 15px;">124</span><span class="profile-stat-lbl">Projects</span></div>
+              </div>
+            </div>
+            
+            <!-- Article Card -->
+            <div class="card card-outlined article-card" style="max-width: 100%;">
+              <div class="article-image-area">
+                <span class="article-badge" style="background-color: var(--color-primary-600); color: white; padding: 2px 6px; border-radius: 2px; font-size: 10px;">Design Patterns</span>
+                <svg width="100%" height="100%" viewBox="0 0 200 120" style="background: linear-gradient(135deg, #0f172a, #1e293b);">
+                  <rect x="20" y="20" width="160" height="80" rx="4" fill="none" stroke="rgba(99, 102, 241, 0.4)" stroke-width="2" />
+                  <line x1="40" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.15)" stroke-width="6"/>
+                  <line x1="40" y1="70" x2="110" y2="70" stroke="#14b8a6" stroke-width="6"/>
+                </svg>
+              </div>
+              <div class="article-content" style="padding: var(--space-md);">
+                <span style="font-size: var(--font-size-xs); color: var(--color-neutral-400);">June 17, 2026 • 6 min read</span>
+                <h3 class="article-title" style="font-size: var(--font-size-md); margin-top: 4px; color: var(--color-neutral-900);">Mastering Design Token Architectures</h3>
+                <p class="article-excerpt" style="font-size: var(--font-size-sm); color: var(--color-neutral-500); margin-top: 4px;">Pipelines matching variables to CSS custom properties.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 4: GUIDELINES & QA
+           ========================================== -->
+      <section id="guidelines" class="ds-section">
+        <div class="section-header">
+          <h1 class="section-title">Design Guidelines & Accessibility</h1>
+          <p class="section-desc">Best practices and usage patterns to maintain visual harmony. Includes a live WCAG 2.1 contrast ratio verification widget to ensure ADA-compliant color matchings.</p>
+        </div>
+
+        <div class="guide-container">
+          <div class="guide-block">
+            <h3 class="guide-block-title">Color Harmony & Hierarchy</h3>
+            <p>We implement a strict 60-30-10 color strategy to create visual comfort and clear navigation patterns.</p>
+            <ul class="guide-rule-list">
+              <li class="guide-rule-item">
+                <span class="guide-rule-badge guide-badge-do">Do</span>
+                <span>Use Neutral colors (Slate-50 to 100) for 60% of background areas to let visual elements breathe.</span>
+              </li>
+              <li class="guide-rule-item">
+                <span class="guide-rule-badge guide-badge-do">Do</span>
+                <span>Use Indigo-500 or 600 as the 10% highlight accent on key Call-To-Action buttons and warning states.</span>
+              </li>
+              <li class="guide-rule-item">
+                <span class="guide-rule-badge guide-badge-dont">Don't</span>
+                <span>Combine Primary Brand Indigo buttons and Secondary Teal buttons directly adjacent to each other; it causes cognitive dissonance.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="guide-block">
+            <h3 class="guide-block-title">Spacing & Layout Scales</h3>
+            <p>Our layout grid utilizes an 8px spacing standard to guarantee pixel-perfect sizing, padding, and alignment.</p>
+            <ul class="guide-rule-list">
+              <li class="guide-rule-item">
+                <span class="guide-rule-badge guide-badge-do">Do</span>
+                <span>Stick to increments of 8px (`var(--space-sm)`, `var(--space-md)`, `var(--space-lg)`) for inner card paddings and container grids.</span>
+              </li>
+              <li class="guide-rule-item">
+                <span class="guide-rule-badge guide-badge-dont">Don't</span>
+                <span>Introduce custom padding values (like 17px or 13px) which violate grid integrity. Use `var(--space-ms)` (12px) for snug spacing.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- CONTRAST CHECKER WIDGET -->
+          <div class="contrast-checker-widget">
+            <div class="contrast-header">
+              <h3 class="contrast-title">WCAG 2.1 Contrast Checker</h3>
+              <span class="contrast-badge">Live QA Audit</span>
+            </div>
+            
+            <div class="contrast-grid">
+              <div class="contrast-picker-pane">
+                <p style="color: var(--color-neutral-400); font-size: var(--font-size-sm); margin-bottom: 10px;">
+                  Verify contrast compliance ratios for any combination of background and foreground colors.
+                </p>
+                <div class="contrast-picker-row">
+                  <span class="contrast-picker-label">Foreground Text Color</span>
+                  <div class="contrast-picker-inputs">
+                    <input type="color" id="contrast-fg-picker" class="color-input-dot" value="#ffffff">
+                    <input type="text" id="contrast-fg-text" class="contrast-hex-text" value="#ffffff" maxlength="7">
+                  </div>
+                </div>
+                
+                <div class="contrast-picker-row">
+                  <span class="contrast-picker-label">Background Color</span>
+                  <div class="contrast-picker-inputs">
+                    <input type="color" id="contrast-bg-picker" class="color-input-dot" value="#4f46e5">
+                    <input type="text" id="contrast-bg-text" class="contrast-hex-text" value="#4f46e5" maxlength="7">
+                  </div>
+                </div>
+              </div>
+
+              <div class="contrast-result-pane">
+                <div class="contrast-ratio-display">
+                  <div class="contrast-ratio-num" id="contrast-ratio-value">4.5:1</div>
+                  <div class="contrast-ratio-lbl">Contrast Ratio</div>
+                </div>
+
+                <div class="contrast-preview-text" id="contrast-preview-box">
+                  Sample Typography Preview
+                </div>
+
+                <div class="contrast-scores">
+                  <div class="contrast-score-item">
+                    <span class="contrast-score-val pass" id="score-aa-normal">Pass</span>
+                    <span class="contrast-score-name">Normal Text (AA)</span>
+                  </div>
+                  <div class="contrast-score-item">
+                    <span class="contrast-score-val pass" id="score-aaa-normal">Pass</span>
+                    <span class="contrast-score-name">Normal Text (AAA)</span>
+                  </div>
+                  <div class="contrast-score-item">
+                    <span class="contrast-score-val pass" id="score-aa-large">Pass</span>
+                    <span class="contrast-score-name">Large Text (AA)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 5: FIGMA & DEV EXPORT
+           ========================================== -->
+      <section id="export" class="ds-section">
+        <div class="section-header">
+          <h1 class="section-title">Design Handoff & Variable Export</h1>
+          <p class="section-desc">Export Design Tokens directly in formats matching developer tools and Figma's native variables API structure.</p>
+        </div>
+
+        <div class="export-grid">
+          <div class="export-item">
+            <h3 class="export-item-title">Figma Variables JSON</h3>
+            <p class="export-item-desc">Formatted structure mapping color palettes, spacing metrics, and radiuses. Copy or download directly to import via Figma Variables importer plugins.</p>
+            <div class="export-btn-container">
+              <button class="btn btn-sm btn-primary" onclick="downloadFigmaTokens()">Download JSON</button>
+            </div>
+          </div>
+
+          <div class="export-item">
+            <h3 class="export-item-title">CSS Custom Properties</h3>
+            <p class="export-item-desc">Raw CSS token definitions to plug directly into your global root styles.</p>
+            <div class="export-btn-container">
+              <button class="btn btn-sm btn-secondary" onclick="copyCSSVariables()">Copy CSS Tokens</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="code-snippet-box" style="margin-top: var(--space-xl);">
+          <div class="code-header">
+            <span class="code-title">Figma Variables Format Preview (figma_tokens.json)</span>
+            <button class="copy-btn" onclick="navigator.clipboard.writeText(document.getElementById('figma-json-preview').innerText)">Copy JSON</button>
+          </div>
+          <div class="code-body">
+            <pre><code id="figma-json-preview">{
+  "color": {
+    "primary": {
+      "500": { "$value": "#6366f1", "$type": "color" }
+    }
+  }
+}</code></pre>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
