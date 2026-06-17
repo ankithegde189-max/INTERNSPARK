@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SparkFlow AI — Interactive Design & Mockup Workspace</title>
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="workspace.css">
+</head>
+<body>
+
+  <!-- WORKSPACE WRAPPER -->
+  <div class="workspace">
+    
+    <!-- TOP NAVBAR -->
+    <header class="workspace-header">
+      <div class="header-left">
+        <div class="editor-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <span class="logo-name">AuraCraft Studio</span>
+        </div>
+        <div class="file-crumb">
+          <span class="file-crumb-root">Projects</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+          <span class="file-crumb-active">sparkflow_landing_v1.design</span>
+        </div>
+      </div>
+
+      <!-- CANVAS DEVICE / VIEW TOGGLES -->
+      <div class="header-center">
+        <div class="control-group device-controls">
+          <button class="control-btn active" id="btn-desktop" title="Desktop Frame (1440px)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+            <span>Desktop</span>
+          </button>
+          <button class="control-btn" id="btn-mobile" title="Mobile Frame (375px)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+            <span>Mobile</span>
+          </button>
+          <button class="control-btn" id="btn-responsive" title="Fit to Screen Preview">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+            <span>Responsive</span>
+          </button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="control-group mode-controls">
+          <button class="control-btn active" id="btn-hifi" title="Render High-Fidelity Mockup">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/>
+            </svg>
+            <span>High-Fi</span>
+          </button>
+          <button class="control-btn" id="btn-wireframe" title="Toggle Wireframe Outline Blueprint">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/>
+            </svg>
+            <span>Wireframe</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <a href="assets/desktop-mockup.png" download="sparkflow-desktop-mockup.png" class="action-btn" id="dl-desktop-png">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          <span>Export Desktop</span>
+        </a>
+        <a href="assets/mobile-mockup.png" download="sparkflow-mobile-mockup.png" class="action-btn" id="dl-mobile-png">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          <span>Export Mobile</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- MAIN WORKSPACE WORKAREA -->
+    <main class="workspace-body">
+      
+      <!-- CENTRAL CANVAS CONTAINER -->
+      <section class="canvas-area">
+        <div class="canvas-viewport" id="canvas-viewport">
+          <div class="iframe-container shadow-frame" id="iframe-container">
+            <div class="frame-tag" id="frame-tag">Desktop - 1440px</div>
+            <!-- The actual landing page -->
+            <iframe src="landing.html" id="preview-iframe" title="Design Preview Canvas"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIDEBAR INSPECTOR (Tabs: Design System Specs, Rationale, Exports) -->
+      <aside class="sidebar-inspector">
+        <div class="tabs-nav">
+          <button class="tab-btn active" data-tab="tab-specs">Specs</button>
+          <button class="tab-btn" data-tab="tab-rationale">Rationale</button>
+          <button class="tab-btn" data-tab="tab-assets">Downloads</button>
+        </div>
+
+        <div class="tab-content-container">
+          
+          <!-- TAB 1: DESIGN SYSTEM SPECS -->
+          <div class="tab-pane active" id="tab-specs">
+            <div class="spec-section">
+              <h3>🎨 Brand Color Palette</h3>
+              <p class="section-desc">Tailored high-contrast scale for modern dark mode aesthetics.</p>
+              
+              <div class="color-grid">
+                <div class="color-item">
+                  <div class="color-swatch" style="background-color: #090d16; border: 1px solid rgba(255,255,255,0.1);"></div>
+                  <div class="color-info">
+                    <span class="color-name">Background Primary</span>
+                    <span class="color-code">#090D16</span>
+                    <span class="color-usage">Main body fill</span>
+                  </div>
+                </div>
+
+                <div class="color-item">
+                  <div class="color-swatch" style="background-color: #111827; border: 1px solid rgba(255,255,255,0.1);"></div>
+                  <div class="color-info">
+                    <span class="color-name">Background Secondary</span>
+                    <span class="color-code">#111827</span>
+                    <span class="color-usage">Nav header & bento grids</span>
+                  </div>
+                </div>
+
+                <div class="color-item">
+                  <div class="color-swatch" style="background-color: #6366f1;"></div>
+                  <div class="color-info">
+                    <span class="color-name">Primary Indigo</span>
+                    <span class="color-code">#6366F1</span>
+                    <span class="color-usage">Primary buttons, links, trigger active</span>
+                  </div>
+                </div>
+
+                <div class="color-item">
+                  <div class="color-swatch" style="background-color: #a855f7;"></div>
+                  <div class="color-info">
+                    <span class="color-name">Accent Violet</span>
+                    <span class="color-code">#A855F7</span>
+                    <span class="color-usage">Gradients, highlight paths, AI nodes</span>
+                  </div>
+                </div>
+
+                <div class="color-item">
+                  <div class="color-swatch" style="background-color: #10b981;"></div>
+                  <div class="color-info">
+                    <span class="color-name">Success Emerald</span>
+                    <span class="color-code">#10B981</span>
+                    <span class="color-usage">Active runners, success indicators</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="spec-section">
+              <h3>✍️ Typography Specs</h3>
+              <div class="typo-list">
+                <div class="typo-item">
+                  <div class="typo-label">h1.hero-title</div>
+                  <div class="typo-family">Outfit, Semi-Bold</div>
+                  <div class="typo-details">3.5rem (56px) / Line Height 1.15</div>
+                </div>
+                <div class="typo-item">
+                  <div class="typo-label">h2.section-title</div>
+                  <div class="typo-family">Outfit, Bold</div>
+                  <div class="typo-details">2.5rem (40px) / Line Height 1.2</div>
+                </div>
+                <div class="typo-item">
+                  <div class="typo-label">body.hero-description</div>
+                  <div class="typo-family">Inter, Regular</div>
+                  <div class="typo-details">1.15rem (18.4px) / Line Height 1.6</div>
+                </div>
+                <div class="typo-item">
+                  <div class="typo-label">code-snippet</div>
+                  <div class="typo-family">Fira Code, Monospace</div>
+                  <div class="typo-details">0.78rem (12.5px) / Line Height 1.5</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="spec-section">
+              <h3>📦 Interactive Components</h3>
+              <p class="section-desc">Inspect properties of UI primitives.</p>
+
+              <!-- Primitive 1 -->
+              <div class="comp-box">
+                <div class="comp-header">
+                  <strong>Button Primary (.btn-primary)</strong>
+                </div>
+                <div class="comp-details">
+                  <code>border-radius: 12px;</code><br>
+                  <code>font-weight: 600;</code><br>
+                  <code>background-color: #6366f1;</code><br>
+                  <code>box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);</code>
+                </div>
+              </div>
+
+              <!-- Primitive 2 -->
+              <div class="comp-box">
+                <div class="comp-header">
+                  <strong>Bento Cards (.bento-card)</strong>
+                </div>
+                <div class="comp-details">
+                  <code>border: 1px solid rgba(255, 255, 255, 0.08);</code><br>
+                  <code>border-radius: 20px;</code><br>
+                  <code>background: rgba(17, 24, 39, 0.7);</code><br>
+                  <code>backdrop-filter: blur(12px);</code>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: DESIGN RATIONALE -->
+          <div class="tab-pane" id="tab-rationale">
+            <div class="rationale-container">
+              <h3>🎯 Landing Page Conversion Strategy</h3>
+              
+              <div class="rationale-block">
+                <h4>1. Focus & Above-The-Fold Engagement</h4>
+                <p>
+                  The hero layout places a highly functional value proposition on the left (directing eye movement) and a live interactive preview of the visual AI orchestrator on the right. By displaying the UI immediately, cognitive friction is dropped since developers can instantly grasp the product's function without reading text blocks.
+                </p>
+              </div>
+
+              <div class="rationale-block">
+                <h4>2. Dual Call-to-Action (CTA) Priority</h4>
+                <p>
+                  We offer a main action button ("Start Free Now") with a heavy Indigo background that pulls attention, paired next to a secondary outlined watch action button. This creates a logical escape hatch for lower-intent visitors who want to learn more before signing up.
+                </p>
+              </div>
+
+              <div class="rationale-block">
+                <h4>3. Social Proof Alignment</h4>
+                <p>
+                  The avatar stack directly under the CTAs links the action step with social proof ("Trusted by 12,000+ engineers"). Customers validate their decision when clicking the button, easing anxiety.
+                </p>
+              </div>
+
+              <div class="rationale-block">
+                <h4>4. Risk Reversal at Checkout</h4>
+                <p>
+                  The CTA sign-up form employs triple trust claims below the form: 
+                  <em>No credit card required</em>, <em>100 free runs/month</em>, and <em>Cancel anytime</em>. These directly addresses user loss-aversion.
+                </p>
+              </div>
+
+              <div class="rationale-block">
+                <h4>5. Grayscale Wireframe Rationale</h4>
+                <p>
+                  The wireframe blueprint model isolates visual architecture from high-impact aesthetics. It verifies that layout grids, reading hierarchy, and button contrast function well without relying on colorful glow elements.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: DOWNLOADS -->
+          <div class="tab-pane" id="tab-assets">
+            <div class="assets-downloads">
+              <h3>📦 Mockups and UI Assets</h3>
+              <p class="section-desc">Download high-resolution mockup PNGs generated directly from design files.</p>
+              
+              <div class="download-card">
+                <div class="dl-thumbnail">
+                  <img src="assets/desktop-mockup.png" alt="Desktop Mockup Preview">
+                </div>
+                <div class="dl-details">
+                  <strong>Desktop High-Fi Mockup</strong>
+                  <span>PNG format (1440 x 900)</span>
+                  <a href="assets/desktop-mockup.png" download="sparkflow-desktop-mockup.png" class="btn btn-primary btn-sm">Download PNG</a>
+                </div>
+              </div>
+
+              <div class="download-card">
+                <div class="dl-thumbnail mobile-thumbnail">
+                  <img src="assets/mobile-mockup.png" alt="Mobile Mockup Preview">
+                </div>
+                <div class="dl-details">
+                  <strong>Mobile High-Fi Mockup</strong>
+                  <span>PNG format (375 x 812)</span>
+                  <a href="assets/mobile-mockup.png" download="sparkflow-mobile-mockup.png" class="btn btn-primary btn-sm">Download PNG</a>
+                </div>
+              </div>
+
+              <div class="download-card">
+                <div class="dl-details" style="padding: 16px; width: 100%;">
+                  <strong>Figma Importable Layout (SVG)</strong>
+                  <p style="font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 12px;">
+                    Download the structured SVG file which can be directly dragged into Figma or Sketch to recreate layers.
+                  </p>
+                  <a href="assets/sparkflow-layout.svg" download="sparkflow-figma-layout.svg" class="btn btn-secondary btn-sm" id="btn-export-svg">Download SVG Layer</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </main>
+
+  </div>
+
+  <script src="workspace.js"></script>
+</body>
+</html>

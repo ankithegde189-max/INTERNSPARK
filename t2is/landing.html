@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SparkFlow AI — Visual Orchestration for AI Workflows</title>
+  <!-- Google Fonts: Outfit (headings) and Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+  <!-- Wireframe Grid Background (Only visible or styled in wireframe mode / high-fi grid) -->
+  <div class="background-grid"></div>
+  <div class="radial-glow-1"></div>
+  <div class="radial-glow-2"></div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="main-header">
+    <div class="container header-container">
+      <div class="logo">
+        <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Spark<span>Flow</span></span>
+        <span class="wireframe-only-badge">LOGOTYPE</span>
+      </div>
+      
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#editor-preview">Node Builder</a>
+        <a href="#testimonials">Customers</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="btn-text">Sign In</a>
+        <a href="#pricing" class="btn btn-primary">Start Free</a>
+      </div>
+
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span class="badge-dot"></span>
+          <span class="badge-text">v2.4 SparkFlow Orchestrator is Live</span>
+          <span class="wireframe-only-badge">BADGE_PILL</span>
+        </div>
+        
+        <h1 class="hero-title">Orchestrate AI agents with <span class="gradient-text">visual precision</span>.</h1>
+        <p class="hero-description">
+          Connect LLMs, vector search, databases, and custom APIs on a visual drag-and-drop canvas. Ship robust production-ready AI workflows in minutes, not weeks.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#pricing" class="btn btn-primary btn-lg">
+            <span>Start Free Now</span>
+            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#editor-preview" class="btn btn-secondary btn-lg">
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" fill="currentColor"/>
+              <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <span>Watch 2-min Demo</span>
+          </a>
+        </div>
+
+        <div class="hero-social-proof">
+          <div class="avatar-group">
+            <div class="avatar"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Dev 1"></div>
+            <div class="avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Dev 2"></div>
+            <div class="avatar"><img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=100&q=80" alt="Dev 3"></div>
+            <div class="avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Dev 4"></div>
+            <span class="wireframe-only-badge">AVATARS</span>
+          </div>
+          <div class="social-proof-text">
+            <strong>Trusted by 12,000+ engineers</strong> at companies like Stripe, Vercel, and Retool.
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual: Node Canvas Mockup -->
+      <div id="editor-preview" class="hero-visual">
+        <span class="wireframe-only-badge absolute-top-right">HERO_VISUAL_CONTAINER</span>
+        <div class="editor-window">
+          <div class="editor-header">
+            <div class="window-controls">
+              <span class="control-dot close"></span>
+              <span class="control-dot minimize"></span>
+              <span class="control-dot expand"></span>
+            </div>
+            <div class="editor-tab">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z"/>
+              </svg>
+              <span>agent_support_routing.flow</span>
+            </div>
+          </div>
+
+          <div class="editor-canvas">
+            <!-- Grid lines inside canvas -->
+            <div class="canvas-grid-bg"></div>
+
+            <!-- NODE 1: User Request (Trigger) -->
+            <div class="node trigger-node" style="top: 40px; left: 40px;">
+              <span class="wireframe-only-badge">NODE_1</span>
+              <div class="node-header">
+                <div class="node-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+                  </svg>
+                </div>
+                <div class="node-title">Webhook Trigger</div>
+                <span class="node-badge">Input</span>
+              </div>
+              <div class="node-body">
+                <div class="node-param">
+                  <span class="param-name">Event</span>
+                  <span class="param-value">customer.ticket_created</span>
+                </div>
+              </div>
+              <div class="handle handle-right active-handle"></div>
+            </div>
+
+            <!-- SVG connection paths -->
+            <svg class="connection-svg">
+              <path class="connection-path glowing-path-1" d="M 230 100 C 290 100, 270 170, 330 170" fill="none" stroke="url(#gradient-line-1)" stroke-width="3"/>
+              <path class="connection-path glowing-path-2" d="M 520 170 C 580 170, 560 105, 620 105" fill="none" stroke="url(#gradient-line-2)" stroke-width="3"/>
+              <path class="connection-path glowing-path-3" d="M 520 200 C 580 200, 560 265, 620 265" fill="none" stroke="url(#gradient-line-3)" stroke-width="3"/>
+
+              <defs>
+                <linearGradient id="gradient-line-1" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#6366f1" />
+                  <stop offset="100%" stop-color="#a855f7" />
+                </linearGradient>
+                <linearGradient id="gradient-line-2" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#a855f7" stop-opacity="1" />
+                  <stop offset="100%" stop-color="#10b981" stop-opacity="1" />
+                </linearGradient>
+                <linearGradient id="gradient-line-3" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#a855f7" stop-opacity="1" />
+                  <stop offset="100%" stop-color="#f59e0b" stop-opacity="1" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- NODE 2: LLM Classifier -->
+            <div class="node llm-node active-node" style="top: 110px; left: 330px;">
+              <span class="wireframe-only-badge">NODE_2</span>
+              <div class="node-header">
+                <div class="node-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>
+                  </svg>
+                </div>
+                <div class="node-title">Router AI Agent</div>
+                <span class="node-badge secondary">LLM</span>
+              </div>
+              <div class="node-body">
+                <div class="node-param">
+                  <span class="param-name">Model</span>
+                  <span class="param-value">gpt-4o-mini</span>
+                </div>
+                <div class="node-param">
+                  <span class="param-name">Prompt</span>
+                  <span class="param-value truncate">"Classify the ticket into..."</span>
+                </div>
+              </div>
+              <div class="handle handle-left active-handle"></div>
+              <div class="handle handle-right active-handle" style="top: 60px;"></div>
+              <div class="handle handle-right active-handle" style="top: 90px;"></div>
+            </div>
+
+            <!-- NODE 3: Fast Response API (Green Flow) -->
+            <div class="node tool-node success-node" style="top: 45px; left: 620px;">
+              <span class="wireframe-only-badge">NODE_3</span>
+              <div class="node-header">
+                <div class="node-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                  </svg>
+                </div>
+                <div class="node-title">Auto Responder</div>
+                <span class="node-badge success">Tool</span>
+              </div>
+              <div class="node-body">
+                <div class="node-param">
+                  <span class="param-name">Template</span>
+                  <span class="param-value">docs_faq_reply</span>
+                </div>
+              </div>
+              <div class="handle handle-left active-handle"></div>
+            </div>
+
+            <!-- NODE 4: Escalation Workflow (Orange Flow) -->
+            <div class="node tool-node warning-node" style="top: 205px; left: 620px;">
+              <span class="wireframe-only-badge">NODE_4</span>
+              <div class="node-header">
+                <div class="node-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+                  </svg>
+                </div>
+                <div class="node-title">Slack Escalation</div>
+                <span class="node-badge warning">Action</span>
+              </div>
+              <div class="node-body">
+                <div class="node-param">
+                  <span class="param-name">Channel</span>
+                  <span class="param-value">#support-tier-2</span>
+                </div>
+              </div>
+              <div class="handle handle-left active-handle"></div>
+            </div>
+
+            <!-- Running indicator badge -->
+            <div class="canvas-indicator">
+              <span class="pulse-dot"></span>
+              <span>Running Live (Latency: 284ms)</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES BENTO GRID -->
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Designed for developers building the <span class="gradient-text">future of AI</span>.</h2>
+        <p class="section-subtitle">
+          Everything you need to visual-code, audit, secure, and deploy agentic AI pipelines at scale.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Feature 1: Drag & Drop Node Editor (Large 2-column) -->
+        <div class="bento-card bento-lg">
+          <span class="wireframe-only-badge">BENTO_CARD_1</span>
+          <div class="bento-card-info">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="bento-card-title">Infinite Flow Editor</h3>
+            <p class="bento-card-description">
+              Visually map conditional logic, loops, agent feedback loops, and error fallbacks. Write raw JavaScript or Python inside nodes whenever custom logic is required.
+            </p>
+          </div>
+          <div class="bento-card-graphic">
+            <div class="mini-node-network">
+              <span class="mini-node">Trigger</span>
+              <span class="mini-line"></span>
+              <span class="mini-node highlight">Router LLM</span>
+              <span class="mini-line"></span>
+              <span class="mini-node">API Call</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2: High Observability (1-column) -->
+        <div class="bento-card">
+          <span class="wireframe-only-badge">BENTO_CARD_2</span>
+          <div class="bento-card-info">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 12h22M12 2v20M4.93 4.93l14.14 14.14M4.93 19.07l14.14-14.14"/>
+              </svg>
+            </div>
+            <h3 class="bento-card-title">Full Trace Debugging</h3>
+            <p class="bento-card-description">
+              Trace execution steps in real time. Inspect prompts, variables, tokens spent, latency, and system outputs inside every single node execution.
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 3: Multi-Agent Support (1-column) -->
+        <div class="bento-card">
+          <span class="wireframe-only-badge">BENTO_CARD_3</span>
+          <div class="bento-card-info">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="bento-card-title">Autonomous Agents</h3>
+            <p class="bento-card-description">
+              Assign roles, prompts, and separate tools to sub-agents. Let them cooperate or peer-review outputs to reduce hallucinations down to 0.1%.
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 4: One-Click Deploy API (Large 2-column) -->
+        <div class="bento-card bento-lg">
+          <span class="wireframe-only-badge">BENTO_CARD_4</span>
+          <div class="bento-card-info">
+            <div class="bento-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3 class="bento-card-title">Deploy as Serverless Endpoint</h3>
+            <p class="bento-card-description">
+              Instantly compile visual flows into hosted, auto-scaling REST endpoints. Access them via a secure SDK or webhooks. Built-in rate limiting and API key management included.
+            </p>
+          </div>
+          <div class="bento-card-graphic sdk-graphic">
+            <pre class="code-snippet"><code><span class="code-keyword">const</span> flow = <span class="code-keyword">new</span> <span class="code-class">SparkFlow</span>({ apiKey: <span class="code-string">"sf_live_..."</span> });
+<span class="code-keyword">const</span> result = <span class="code-keyword">await</span> flow.run(<span class="code-string">"agent_support_routing"</span>, {
+  ticketText: <span class="code-string">"Cannot reset password on login"</span>
+});</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST & TESTIMONIALS -->
+  <section id="testimonials" class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Endorsed by engineering leaders.</h2>
+        <p class="section-subtitle">Read how startups and enterprises build and maintain AI systems using SparkFlow.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <span class="wireframe-only-badge">TESTIMONIAL_1</span>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Before SparkFlow, maintaining prompts and conditional loops in our code felt like a house of cards. Now our product managers can audit prompts visually and developers deploy new features in an afternoon instead of a week."
+          </p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&w=100&q=80" alt="Sarah Chen" class="author-img">
+            <div class="author-info">
+              <span class="author-name">Sarah Chen</span>
+              <span class="author-title">VP of Engineering, VeloTech</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <span class="wireframe-only-badge">TESTIMONIAL_2</span>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Our multi-agent customer support flow requires fetching database logs, validating inputs, and routing to human reps. SparkFlow handles this logic visually and exposes it as a single serverless endpoint. Absolute game-changer."
+          </p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80" alt="Marcus Vance" class="author-img">
+            <div class="author-info">
+              <span class="author-name">Marcus Vance</span>
+              <span class="author-title">Principal AI Engineer, Launchpad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <span class="wireframe-only-badge">TESTIMONIAL_3</span>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "We were able to decrease our LLM token spend by 42% simply by using SparkFlow's prompt testing nodes and router blocks to direct simple queries to smaller models and complex queries to bigger LLMs."
+          </p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80" alt="Elena Rostova" class="author-img">
+            <div class="author-info">
+              <span class="author-name">Elena Rostova</span>
+              <span class="author-title">Co-Founder, Synthetyx</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING & CALL TO ACTION (CTA) -->
+  <section id="pricing" class="cta-section">
+    <div class="container">
+      <div class="cta-card">
+        <span class="wireframe-only-badge">CTA_CARD_CONTAINER</span>
+        <div class="cta-card-content">
+          <h2 class="cta-title">Build your first AI workflow in 5 minutes.</h2>
+          <p class="cta-description">
+            Sign up for the SparkFlow Developer Tier. Get 100 workflow executions per month, full visual debugging, and unlimited local agents.
+          </p>
+          
+          <!-- Conversion form -->
+          <form class="cta-form" onsubmit="event.preventDefault(); alert('Free trial created (Demo Mode)! Welcome to SparkFlow AI.');">
+            <div class="input-wrapper">
+              <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <input type="email" placeholder="Enter your work email" required aria-label="Work email address">
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">
+              <span>Create Free Account</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19"/>
+              </svg>
+            </button>
+          </form>
+
+          <div class="cta-trust-badges">
+            <div class="trust-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>No credit card required</span>
+            </div>
+            <div class="trust-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>100 free runs/mo</span>
+            </div>
+            <div class="trust-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Cancel anytime</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <div class="logo">
+          <svg class="logo-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">Spark<span>Flow</span></span>
+        </div>
+        <p class="brand-desc">Visual orchestration for production AI pipelines.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#editor-preview">Node Builder</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#">Roadmap</a>
+        </div>
+        <div class="footer-col">
+          <h4>Developers</h4>
+          <a href="#">Documentation</a>
+          <a href="#">API Reference</a>
+          <a href="#">GitHub Integration</a>
+          <a href="#">System Status</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Contact Support</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 SparkFlow Inc. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Discord">Discord</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Minimal interaction script for mobile menu toggle inside iframe
+    document.querySelector('.mobile-nav-toggle').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('nav-active');
+    });
+  </script>
+
+</body>
+</html>
