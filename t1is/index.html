@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura - AI Mindfulness Mobile App UX Case Study</title>
+  <meta name="description" content="A comprehensive UX case study and high-fidelity interactive prototype for Aura, an AI-powered mindfulness and mood companion mobile application.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Mobile View Switching Tabs -->
+  <div class="mobile-view-tabs" id="mobile-tabs-bar">
+    <button class="mobile-tab-btn active" id="tab-btn-study">1. UX Case Study</button>
+    <button class="mobile-tab-btn" id="tab-btn-proto">2. High-Fi Prototype</button>
+  </div>
+
+  <div class="app-container">
+    
+    <!-- ==========================================================================
+         LEFT COLUMN: COMPREHENSIVE UX CASE STUDY CONTENT
+         ========================================================================== -->
+    <main class="case-study-column" id="case-study-view">
+      
+      <!-- Case Study Title Block -->
+      <header class="cs-header">
+        <span class="cs-tag">UX Case Study</span>
+        <h1 class="cs-title">Aura</h1>
+        <p class="cs-subtitle">AI-Powered Mindfulness & Mood Companion — Designing an adaptive mental well-being experience for modern professionals.</p>
+        
+        <div class="cs-meta-grid">
+          <div class="meta-item">
+            <h4>Role</h4>
+            <p>Lead Product Designer</p>
+          </div>
+          <div class="meta-item">
+            <h4>Timeline</h4>
+            <p>4 Weeks (Q2 2026)</p>
+          </div>
+          <div class="meta-item">
+            <h4>Scope</h4>
+            <p>iOS Mobile App</p>
+          </div>
+          <div class="meta-item">
+            <h4>Tools</h4>
+            <p>Vite, Figma, CSS Grid</p>
+          </div>
+        </div>
+
+        <button class="btn-pdf-download" id="download-pdf-btn">
+          <span>⬇️</span> Download Complete Case Study (PDF)
+        </button>
+      </header>
+
+      <!-- Section 1: Overview & Executive Summary -->
+      <section class="cs-section" id="sec-overview">
+        <h2 class="section-title"><span class="section-number">1</span> Overview & Problem</h2>
+        <p>In today's fast-paced, always-connected world, emotional burnout and stress have reached record heights. While mindfulness apps exist, they frequently fail to keep users engaged because of a static, one-size-fits-all model. Users must search through hundreds of courses, which introduces choice paralysis at times of high anxiety.</p>
+        
+        <div class="insight-card" style="margin-bottom: 20px; background: rgba(123, 44, 191, 0.08); border-color: var(--accent-purple-glow);">
+          <h5 style="color: var(--accent-lavender);">🚨 The core challenge</h5>
+          <p style="color: var(--text-secondary);">How can we design a mindful companion that dynamically adapts to a user's real-time emotional state, eliminating cognitive friction and offering instant, personalized relief?</p>
+        </div>
+
+        <p><strong>The Solution:</strong> Aura is a responsive mobile app that uses a lightweight mood-log tracker and AI insights to recommend immediate breathing, mindfulness, or recovery sessions. It simplifies the user journey down to a single question: <em>"How are you feeling right now?"</em> and handles the cognitive heavy lifting in the background.</p>
+      </section>
+
+      <!-- Section 2: User Research & Target Personas -->
+      <section class="cs-section" id="sec-research">
+        <h2 class="section-title"><span class="section-number">2</span> Research & Personas</h2>
+        <p>To validate our assumptions, we conducted user surveys with 140 participants and 8 in-depth interviews. Our quantitative and qualitative findings confirmed that users abandon well-being apps primarily due to visual clutter, long onboarding flows, and a lack of daily positive reinforcement.</p>
+
+        <!-- Stats Grid -->
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-number">74%</div>
+            <div class="stat-label">experience daily work-related stress</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">62%</div>
+            <div class="stat-label">gave up on previous apps due to choice fatigue</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">81%</div>
+            <div class="stat-label">prefer short 5-minute breathing guides</div>
+          </div>
+        </div>
+
+        <!-- Personas Grid -->
+        <div class="persona-grid">
+          
+          <!-- Persona 1: Sarah -->
+          <article class="persona-card">
+            <div class="persona-header">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150&h=150" alt="Sarah" class="persona-avatar">
+              <div class="persona-name">
+                <h3>Sarah, 29</h3>
+                <p>Busy Marketing Lead • San Francisco</p>
+              </div>
+            </div>
+            <blockquote class="persona-quote">
+              "I have a million things running through my head. When I open a meditation app, I don't want to browse libraries — I just need to calm down right now."
+            </blockquote>
+            <div class="persona-details-grid">
+              <div class="persona-list-col">
+                <h4>🎯 Goals</h4>
+                <ul>
+                  <li>Quick stress relief between work meetings.</li>
+                  <li>Track how sleep and workload affect her mood.</li>
+                  <li>Build a manageable, low-effort daily habit.</li>
+                </ul>
+              </div>
+              <div class="persona-list-col pain-points">
+                <h4>⚠️ Pain Points</h4>
+                <ul>
+                  <li>Fatigued by overly complex catalog structures.</li>
+                  <li>Forgets to check-in without helpful, subtle cues.</li>
+                  <li>Finds long sessions (20+ mins) intimidating.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Persona 2: Alex -->
+          <article class="persona-card">
+            <div class="persona-header">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=150&h=150" alt="Alex" class="persona-avatar">
+              <div class="persona-name">
+                <h3>Alex, 22</h3>
+                <p>Postgraduate Student • Boston</p>
+              </div>
+            </div>
+            <blockquote class="persona-quote">
+              "I love looking at analytics. I want to see my progress over weeks so I can understand what activities are actually helping me stay focused."
+            </blockquote>
+            <div class="persona-details-grid">
+              <div class="persona-list-col">
+                <h4>🎯 Goals</h4>
+                <ul>
+                  <li>Analyze mood correlation charts weekly.</li>
+                  <li>Understand patterns in his cognitive fatigue.</li>
+                  <li>Earn badges to stay motivated to practice.</li>
+                </ul>
+              </div>
+              <div class="persona-list-col pain-points">
+                <h4>⚠️ Pain Points</h4>
+                <ul>
+                  <li>Lacks insight into the causes of emotional dips.</li>
+                  <li>Bored by traditional, dry meditation timers.</li>
+                  <li>Finds basic tracker apps lack professional visual feedback.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Section 3: Information Architecture & User Flow -->
+      <section class="cs-section" id="sec-flows">
+        <h2 class="section-title"><span class="section-number">3</span> Interactive User Flow</h2>
+        <p>To reduce choice fatigue, we streamlined the user journey. The information architecture focuses on four top-level hubs: Home (Dashboard), Meditation Player, Mood Analytics, and Profile, all interconnected via an intuitive bottom navigation system.</p>
+        
+        <p><em>Interact with the flow nodes below to view their structural role in the app:</em></p>
+
+        <div class="ia-flow-container">
+          <svg class="svg-diagram" viewBox="0 0 500 240" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#6e678a" />
+              </marker>
+              <marker id="arrowhead-active" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#00f5d4" />
+              </marker>
+            </defs>
+
+            <!-- Flow Paths (Arrows) -->
+            <path d="M 115 70 L 172 70" class="svg-arrow svg-arrow-active" id="arrow-onb-home" />
+            <path d="M 230 95 L 230 152" class="svg-arrow" id="arrow-home-anal" />
+            <path d="M 288 70 L 345 70" class="svg-arrow" id="arrow-home-play" />
+            <path d="M 288 180 L 345 180" class="svg-arrow" id="arrow-anal-prof" />
+            
+            <!-- Nodes -->
+            <g class="flow-node-group" data-screen="splash">
+              <rect x="15" y="45" width="100" height="50" rx="8" class="svg-node active-node" id="node-splash" />
+              <text x="65" y="74" class="svg-text">1. Onboarding</text>
+            </g>
+
+            <g class="flow-node-group" data-screen="home">
+              <rect x="180" y="45" width="108" height="50" rx="8" class="svg-node" id="node-home" />
+              <text x="234" y="74" class="svg-text">2. Home Panel</text>
+            </g>
+
+            <g class="flow-node-group" data-screen="player">
+              <rect x="355" y="45" width="115" height="50" rx="8" class="svg-node" id="node-player" />
+              <text x="412" y="74" class="svg-text">3. Audio Player</text>
+            </g>
+
+            <g class="flow-node-group" data-screen="analytics">
+              <rect x="180" y="155" width="108" height="50" rx="8" class="svg-node" id="node-analytics" />
+              <text x="234" y="184" class="svg-text">4. Mood Analytics</text>
+            </g>
+
+            <g class="flow-node-group" data-screen="profile">
+              <rect x="355" y="155" width="115" height="50" rx="8" class="svg-node" id="node-profile" />
+              <text x="412" y="184" class="svg-text">5. User Profile</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="flow-step-desc" id="flow-explanation">
+          <h4 id="flow-exp-title">Step 1: Onboarding / Mood Check-in</h4>
+          <p id="flow-exp-text">The user launches the app and is greeted with a clean, conversational screen to set their focus goals. This initial check-in seeds the AI engine with active parameters without overwhelming the user with signup forms.</p>
+        </div>
+      </section>
+
+      <!-- Section 4: Low & Mid-Fidelity Wireframes -->
+      <section class="cs-section" id="sec-wireframes">
+        <div class="wireframe-control-bar">
+          <h2 class="section-title" style="margin-bottom:0;"><span class="section-number">4</span> Wireframes</h2>
+          <div class="wireframe-toggle" role="tablist">
+            <button class="wireframe-toggle-btn active" id="btn-toggle-sketch" role="tab" aria-selected="true">Low-Fi Sketch</button>
+            <button class="wireframe-toggle-btn" id="btn-toggle-midfi" role="tab" aria-selected="false">Mid-Fi Wireframe</button>
+          </div>
+        </div>
+        <p>We iterated rapidly, moving from low-fidelity analog layouts to structured mid-fidelity grey-box wireframes. Our layouts prioritize thumb-friendly touch zones, placing critical interactive elements in the middle and bottom thirds of the viewport.</p>
+
+        <!-- Interactive Wireframe Workspace -->
+        <div class="wireframe-canvas mode-sketch" id="wf-workspace">
+          
+          <!-- Screen 1: Splash -->
+          <div class="wf-screen">
+            <div class="wf-screen-title">Splash Onboarding</div>
+            <div class="wf-placeholder-box">
+              <div class="wf-circle">☀️</div>
+              <div class="wf-text-large">Aura App</div>
+              <div class="wf-line"></div>
+              <div class="wf-line short"></div>
+            </div>
+            <div class="wf-btn">Get Started</div>
+          </div>
+
+          <!-- Screen 2: Dashboard -->
+          <div class="wf-screen">
+            <div class="wf-screen-title">Home Dashboard</div>
+            <div class="wf-header-bar">
+              <span class="wf-text-small">Hello, User</span>
+              <span class="wf-text-small">🔥 5d</span>
+            </div>
+            <div class="wf-card">
+              <span class="wf-text-small">How is your mood?</span>
+              <div style="display:flex; justify-content:space-around; margin-top:4px;">
+                <div class="wf-text-small">😢</div>
+                <div class="wf-text-small">😐</div>
+                <div class="wf-text-small">😊</div>
+              </div>
+            </div>
+            <div class="wf-card">
+              <span class="wf-text-large">Daily Recommendation</span>
+              <div class="wf-line"></div>
+            </div>
+            <div class="wf-line short"></div>
+          </div>
+
+          <!-- Screen 3: Player -->
+          <div class="wf-screen">
+            <div class="wf-screen-title">Breathing Player</div>
+            <div class="wf-header-bar">
+              <span class="wf-text-small">← Exit</span>
+              <span class="wf-text-small">Focus</span>
+            </div>
+            <div style="text-align:center; flex:1; display:flex; flex-direction:column; justify-content:center;">
+              <div class="wf-circle">🧘</div>
+              <div class="wf-text-large">Breath Sync</div>
+              <div class="wf-line" style="margin: 6px auto;"></div>
+            </div>
+            <div class="wf-btn" style="border-radius: 50%; width: 40px; height: 40px; margin: 0 auto;">⏯️</div>
+          </div>
+
+        </div>
+
+        <div class="wireframe-annotation">
+          💡 <strong>Key Design Decision:</strong> By locating the audio player back button at the top left and home gesture triggers at the bottom, we ensure that users do not accidentally quit meditation sessions. The primary media actions are isolated in the center.
+        </div>
+      </section>
+
+      <!-- Section 5: Visual Design & Tokens -->
+      <section class="cs-section" id="sec-designsystem">
+        <h2 class="section-title"><span class="section-number">5</span> Visual Design System</h2>
+        <p>To support mental clarity, we engineered a calming dark interface that mimics circadian cycles. Deep indigo acts as the base canvas, reducing eye fatigue during nighttime meditations, while high-vibrancy accents draw focus to interactive actions.</p>
+
+        <div class="design-system-grid">
+          <div>
+            <h4 class="home-section-title">Color Tokens</h4>
+            <div class="color-palette-showcase">
+              <div class="color-block" style="background-color: #090714;">
+                <div class="color-name">Canvas</div>
+                <div class="color-hex">#090714</div>
+              </div>
+              <div class="color-block" style="background-color: #1b1635;">
+                <div class="color-name">Card Base</div>
+                <div class="color-hex">#1B1635</div>
+              </div>
+              <div class="color-block" style="background-color: #7b2cbf;">
+                <div class="color-name">Primary</div>
+                <div class="color-hex">#7B2CBF</div>
+              </div>
+              <div class="color-block" style="background-color: #00f5d4;">
+                <div class="color-name">Mint</div>
+                <div class="color-hex">#00F5D4</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="font-showcase-box">
+            <h4 class="home-section-title" style="margin-bottom: 8px;">Typography</h4>
+            <h2>Outfit Sans</h2>
+            <p>Weight: 300, 400, 600, 800. Clean, rounded curves that feel friendly and accessible, balancing tech-forward features with an organic touch.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         RIGHT COLUMN: FIXED INTERACTIVE MOBILE DEVICE PROTOTYPE
+         ========================================================================== -->
+    <section class="prototype-column" id="prototype-view">
+      
+      <!-- Interaction Controller Panel -->
+      <div class="device-controls-card">
+        <h3><span>📱</span> Interactive High-Fi Device</h3>
+        <p>Use the bottom nav inside the phone, click the CTA buttons, or select a screen below to navigate the mock application:</p>
+        <div class="screen-picker-buttons">
+          <button class="screen-picker-btn active" data-screen="splash">Splash</button>
+          <button class="screen-picker-btn" data-screen="home">Home</button>
+          <button class="screen-picker-btn" data-screen="player">Player</button>
+          <button class="screen-picker-btn" data-screen="analytics">Charts</button>
+          <button class="screen-picker-btn" data-screen="profile">Profile</button>
+        </div>
+      </div>
+
+      <!-- iPhone Frame Mockup -->
+      <div class="iphone-mockup">
+        
+        <!-- iPhone Dynamic Notch -->
+        <div class="iphone-notch" aria-hidden="true">
+          <div class="iphone-sensor"></div>
+          <div class="iphone-camera"></div>
+        </div>
+
+        <!-- Phone Swipe Home Indicator -->
+        <div class="iphone-home-indicator" id="home-indicator-btn" title="Return to Dashboard"></div>
+
+        <!-- Viewport screen content -->
+        <div class="phone-screen">
+          
+          <!-- SCREEN 1: SPLASH & ONBOARDING -->
+          <div class="proto-screen active" id="screen-splash">
+            <div class="splash-logo-area">
+              <div class="splash-logo-glow">
+                <span>🧘</span>
+              </div>
+              <h1>Aura</h1>
+              <p>Mindful AI</p>
+            </div>
+            
+            <div class="splash-cta-area">
+              <p class="splash-tagline">Find your quiet center. Adaptive mindfulness shaped to your emotional rhythm.</p>
+              <button class="btn-start-journey" id="splash-start-btn">Begin Journey</button>
+            </div>
+          </div>
+
+          <!-- SCREEN 2: HOME DASHBOARD -->
+          <div class="proto-screen" id="screen-home">
+            <header class="phone-header">
+              <div class="user-profile-header" style="width: 100%; margin-bottom: 0;">
+                <div class="user-welcome">
+                  <h3>Hi, Sarah</h3>
+                  <p>Let's find focus today</p>
+                </div>
+                <div class="streak-badge">
+                  <span>🔥</span> <span id="streak-counter">5 Days</span>
+                </div>
+              </div>
+            </header>
+
+            <div class="phone-content">
+              <!-- Mood Log widget -->
+              <div class="mood-picker-box">
+                <h4>How are you feeling right now?</h4>
+                <div class="mood-selector-row">
+                  <button class="mood-btn mood-sad" data-mood="sad" title="Sad">
+                    <span>😢</span>
+                    <small>Sad</small>
+                  </button>
+                  <button class="mood-btn mood-tired" data-mood="tired" title="Tired">
+                    <span>🥱</span>
+                    <small>Tired</small>
+                  </button>
+                  <button class="mood-btn mood-neutral active" data-mood="neutral" title="Neutral">
+                    <span>😐</span>
+                    <small>Neutral</small>
+                  </button>
+                  <button class="mood-btn mood-good" data-mood="good" title="Good">
+                    <span>😊</span>
+                    <small>Good</small>
+                  </button>
+                  <button class="mood-btn mood-happy" data-mood="happy" title="Happy">
+                    <span>🤩</span>
+                    <small>Happy</small>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Recommendation Card -->
+              <div class="focus-session-card" id="recommended-card-btn">
+                <span class="focus-session-tag">Suggested for you</span>
+                <h4 id="recommended-session-title">Breath Sync</h4>
+                <p id="recommended-session-desc">A 5-minute paced breathing exercise to ground your focus and relieve tension.</p>
+              </div>
+
+              <!-- Audio lists -->
+              <h4 class="home-section-title">Recommended for Evening</h4>
+              <div class="audio-list-row">
+                <div class="audio-list-item" data-goto-player="Deep Sleep Soundscape">
+                  <div class="audio-item-icon">🌙</div>
+                  <div class="audio-item-info">
+                    <h5>Deep Sleep Soundscape</h5>
+                    <p>Ambient noise & soft chords</p>
+                  </div>
+                  <div class="audio-item-duration">25 min</div>
+                </div>
+                
+                <div class="audio-list-item" data-goto-player="Stress Release Therapy">
+                  <div class="audio-item-icon">🍃</div>
+                  <div class="audio-item-info">
+                    <h5>Stress Release Therapy</h5>
+                    <p>Guided physical decompression</p>
+                  </div>
+                  <div class="audio-item-duration">12 min</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dashboard Navigation -->
+            <nav class="phone-nav-bar">
+              <button class="nav-item-btn active" data-nav="home">
+                <span class="nav-icon">🏠</span>
+                <span>Home</span>
+              </button>
+              <button class="nav-item-btn" data-nav="player">
+                <span class="nav-icon">🎧</span>
+                <span>Player</span>
+              </button>
+              <button class="nav-item-btn" data-nav="analytics">
+                <span class="nav-icon">📊</span>
+                <span>Trends</span>
+              </button>
+              <button class="nav-item-btn" data-nav="profile">
+                <span class="nav-icon">👤</span>
+                <span>Profile</span>
+              </button>
+            </nav>
+          </div>
+
+          <!-- SCREEN 3: INTERACTIVE AUDIO PLAYER -->
+          <div class="proto-screen" id="screen-player">
+            <header class="player-header">
+              <button class="btn-player-back" id="player-back-btn">←</button>
+              <h3 id="now-playing-type">Mindfulness Sync</h3>
+              <div style="width: 24px;"></div> <!-- Spacer for alignment -->
+            </header>
+
+            <div class="player-main">
+              <!-- Breathing visualizer circle -->
+              <div class="breathing-ring-outer">
+                <div class="breathing-ring-inner">
+                  <div class="breathing-sphere" id="breathe-circle">
+                    <span class="breathing-text" id="breathe-circle-text">Breathe In</span>
+                    <span class="breathing-subtext" id="breathe-circle-timer">4s</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Metadata -->
+              <div class="player-meta">
+                <h4 id="now-playing-title">Breath Sync</h4>
+                <p id="now-playing-sub">5 Minute Breathing Rhythm</p>
+              </div>
+
+              <!-- Progress bar scrubber -->
+              <div class="scrub-container">
+                <div class="scrub-bar-track" id="player-progress-track">
+                  <div class="scrub-bar-fill" id="player-progress-fill"></div>
+                </div>
+                <div class="scrub-time-row">
+                  <span id="player-time-current">0:00</span>
+                  <span id="player-time-total">5:00</span>
+                </div>
+              </div>
+
+              <!-- Media actions -->
+              <div class="player-buttons">
+                <button class="btn-audio-ctrl">⏮️</button>
+                <button class="btn-audio-ctrl btn-audio-play" id="audio-play-toggle-btn">⏸️</button>
+                <button class="btn-audio-ctrl">⏭️</button>
+              </div>
+            </div>
+
+            <!-- Player Navigation -->
+            <nav class="phone-nav-bar">
+              <button class="nav-item-btn" data-nav="home">
+                <span class="nav-icon">🏠</span>
+                <span>Home</span>
+              </button>
+              <button class="nav-item-btn active" data-nav="player">
+                <span class="nav-icon">🎧</span>
+                <span>Player</span>
+              </button>
+              <button class="nav-item-btn" data-nav="analytics">
+                <span class="nav-icon">📊</span>
+                <span>Trends</span>
+              </button>
+              <button class="nav-item-btn" data-nav="profile">
+                <span class="nav-icon">👤</span>
+                <span>Profile</span>
+              </button>
+            </nav>
+          </div>
+
+          <!-- SCREEN 4: MOOD ANALYTICS -->
+          <div class="proto-screen" id="screen-analytics">
+            <header class="phone-header">
+              <h2>Mood Trends</h2>
+            </header>
+
+            <div class="phone-content" style="padding-top: 10px;">
+              <div class="analytics-top-nav">
+                <button class="analytics-tab active">Week</button>
+                <button class="analytics-tab">Month</button>
+              </div>
+
+              <!-- Interactive mood line graph -->
+              <div class="analytics-graph-card">
+                <h4>Weekly Mood Trend</h4>
+                <div class="svg-chart-container">
+                  <svg class="chart-svg" viewBox="0 0 260 120">
+                    <defs>
+                      <linearGradient id="chart-gradient" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#00f5d4" />
+                        <stop offset="100%" stop-color="#7b2cbf" />
+                      </linearGradient>
+                      <linearGradient id="chart-gradient-area" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="rgba(0, 245, 212, 0.2)" />
+                        <stop offset="100%" stop-color="rgba(123, 44, 191, 0.0)" />
+                      </linearGradient>
+                    </defs>
+
+                    <!-- Horizontal Grid lines -->
+                    <line x1="0" y1="20" x2="260" y2="20" class="chart-grid-line" />
+                    <line x1="0" y1="50" x2="260" y2="50" class="chart-grid-line" />
+                    <line x1="0" y1="80" x2="260" y2="80" class="chart-grid-line" />
+                    <line x1="0" y1="110" x2="260" y2="110" class="chart-grid-line" />
+
+                    <!-- Graph path area -->
+                    <path d="M 20 85 Q 55 90 90 60 T 160 55 T 230 35 L 230 110 L 20 110 Z" class="chart-gradient-fill" id="chart-area-path" />
+                    
+                    <!-- Graph line curve -->
+                    <path d="M 20 85 Q 55 90 90 60 T 160 55 T 230 35" class="chart-line" id="chart-line-path" />
+
+                    <!-- Graph Points -->
+                    <circle cx="20" cy="85" r="4.5" class="chart-point" data-day="Mon" data-mood="Tired" />
+                    <circle cx="55" cy="90" r="4.5" class="chart-point" data-day="Tue" data-mood="Sad" />
+                    <circle cx="90" cy="60" r="4.5" class="chart-point" data-day="Wed" data-mood="Neutral" />
+                    <circle cx="125" cy="70" r="4.5" class="chart-point" data-day="Thu" data-mood="Neutral" />
+                    <circle cx="160" cy="55" r="4.5" class="chart-point" data-day="Fri" data-mood="Good" />
+                    <circle cx="195" cy="45" r="4.5" class="chart-point" data-day="Sat" data-mood="Good" />
+                    <circle cx="230" cy="35" r="4.5" class="chart-point active-point" data-day="Sun" data-mood="Happy" />
+                  </svg>
+                </div>
+                <div class="chart-labels-x">
+                  <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                </div>
+              </div>
+
+              <!-- Dynamic Stats card -->
+              <div class="insight-card">
+                <h5>✨ AI Activity Correlation</h5>
+                <p id="analytics-correlation-text">On days you complete a 5-minute Breath Sync, your logged mood index rises by average of 24%.</p>
+              </div>
+            </div>
+
+            <!-- Analytics Navigation -->
+            <nav class="phone-nav-bar">
+              <button class="nav-item-btn" data-nav="home">
+                <span class="nav-icon">🏠</span>
+                <span>Home</span>
+              </button>
+              <button class="nav-item-btn" data-nav="player">
+                <span class="nav-icon">🎧</span>
+                <span>Player</span>
+              </button>
+              <button class="nav-item-btn active" data-nav="analytics">
+                <span class="nav-icon">📊</span>
+                <span>Trends</span>
+              </button>
+              <button class="nav-item-btn" data-nav="profile">
+                <span class="nav-icon">👤</span>
+                <span>Profile</span>
+              </button>
+            </nav>
+          </div>
+
+          <!-- SCREEN 5: USER PROFILE -->
+          <div class="proto-screen" id="screen-profile">
+            <header class="phone-header">
+              <h2>My Mindful Profile</h2>
+            </header>
+
+            <div class="phone-content" style="padding-top: 10px;">
+              <!-- Profile Card -->
+              <div class="profile-hero">
+                <div class="profile-avatar-box">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150&h=150" alt="Sarah Profile" class="profile-img">
+                  <span class="profile-pro-badge">AI Plus</span>
+                </div>
+                <h3>Sarah Jenkins</h3>
+                <p>Member since May 2026</p>
+              </div>
+
+              <!-- Badges Grid -->
+              <div class="badges-container">
+                <h4 class="home-section-title">Achievements</h4>
+                <div class="badges-grid">
+                  <div class="badge-item">
+                    <div class="badge-icon">🧘</div>
+                    <h5>Zen Master</h5>
+                    <p>5-day streak</p>
+                  </div>
+                  <div class="badge-item">
+                    <div class="badge-icon">⚡</div>
+                    <h5>Deep Sync</h5>
+                    <p>10 sessions</p>
+                  </div>
+                  <div class="badge-item">
+                    <div class="badge-icon">📊</div>
+                    <h5>Insight Seeker</h5>
+                    <p>Mood logged</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Account settings mock links -->
+              <div class="settings-box">
+                <div class="settings-item">
+                  <span>AI Coaching Companion</span>
+                  <span class="settings-val">Active</span>
+                </div>
+                <div class="settings-item">
+                  <span>Daily Reminders</span>
+                  <span class="settings-val">2:00 PM</span>
+                </div>
+                <div class="settings-item" id="reset-prototype-btn">
+                  <span style="color: var(--accent-rose);">Reset Application</span>
+                  <span>🔄</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Profile Navigation -->
+            <nav class="phone-nav-bar">
+              <button class="nav-item-btn" data-nav="home">
+                <span class="nav-icon">🏠</span>
+                <span>Home</span>
+              </button>
+              <button class="nav-item-btn" data-nav="player">
+                <span class="nav-icon">🎧</span>
+                <span>Player</span>
+              </button>
+              <button class="nav-item-btn" data-nav="analytics">
+                <span class="nav-icon">📊</span>
+                <span>Trends</span>
+              </button>
+              <button class="nav-item-btn active" data-nav="profile">
+                <span class="nav-icon">👤</span>
+                <span>Profile</span>
+              </button>
+            </nav>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
